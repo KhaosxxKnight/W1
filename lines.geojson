@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "lines",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::3857" } },
+"features": [
+{ "type": "Feature", "properties": { "id": null }, "geometry": { "type": "MultiLineString", "coordinates": [ [ [ -8125277.653953232802451, -5059632.984363763593137 ], [ -8125265.894022414460778, -5059638.60491893440485 ], [ -8125254.825852232053876, -5059623.818535331636667 ], [ -8125264.7699113804847, -5059627.190868434496224 ] ] ] } }
+]
+}
